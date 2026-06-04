@@ -1,0 +1,393 @@
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6fbfa;
+  padding: 20px;
+  font-weight: 700;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Ubuntu, sans-serif;
+
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Ubuntu, sans-serif;
+
+}
+
+.signup-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Ubuntu, sans-serif;
+
+}
+
+.signup-header .back {
+  cursor: pointer;
+}
+
+.signup-card h1 {
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.input-box:hover {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #27c2b4;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+
+.input-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.eye {
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.send-code {
+  background: #27c2b4;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+
+.hint {
+  color: #6b7280;
+  font-size: 12px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.captcha-label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.captcha-box {
+  background: #e6fbf8;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #1fa9a1;
+}
+
+.checkbox {
+  font-size: 14px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.checkbox a {
+  color: #27c2b4;
+  margin-left: 4px;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  background: #9fb6bb;
+  border: none;
+  border-radius: 14px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #6b7280;
+}
+
+.social-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-buttons button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-text a {
+  color: #27c2b4;
+}
+
+
+/* Credentials container */
+.credentials-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Helvetica Neue, Ubuntu, sans-serif;
+}
+
+/* Each credential row */
+.credentials-box p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Label */
+.credentials-box b {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Copy button */
+.copy-btn {
+  background: transparent;
+  border: 1px solid #27c2b4;
+  color: #27c2b4;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.copy-btn:hover {
+  background: #27c2b4;
+  color: #ffffff;
+}
+
+/* Login button */
+.login-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px 0;
+  background: #27c2b4;
+  border: none;
+  border-radius: 14px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Helvetica Neue, Ubuntu, sans-serif;
+  transition: all 0.3s ease;
+}
+.tickoutline{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.login-btn:hover {
+  background: #22b3a6;
+  box-shadow: 0 10px 25px rgba(39, 194, 180, 0.35);
+  transform: translateY(-1px);
+}
+
+
+
+.copy-btn {
+  margin-left: 8px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #22b8a0;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.copy-btn:hover {
+  background: #1fa897;
+}
+
+.copy-btn.copied {
+  background: #16a34a; /* green */
+}
+
+/* ===============================
+   MOBILE VIEW (PHONES)
+   max-width: 480px
+================================ */
+@media (max-width: 480px) {
+
+  .signup-wrapper {
+    padding: 12px;
+    align-items: flex-start;
+  }
+
+  .signup-card {
+    max-width: 100%;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: none;
+  }
+
+  .signup-header {
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .signup-card h1 {
+    font-size: 20px;
+    margin-top: 14px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+
+  .input-box {
+    padding: 10px 12px;
+    border-radius: 10px;
+  }
+
+  .input-box input {
+    font-size: 14px;
+  }
+
+  .captcha-box {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .checkbox {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .create-btn {
+    padding: 13px;
+    font-size: 14px;
+    border-radius: 12px;
+  }
+
+  .login-text {
+    font-size: 13px;
+  }
+
+  /* SUCCESS BOX */
+  .credentials-box {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .credentials-box p {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .copy-btn {
+    margin-left: 0;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+    padding: 13px 0;
+    border-radius: 12px;
+  }
+
+  .tickoutline svg {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+
+@media (max-width: 360px) {
+  .signup-card h1 {
+    font-size: 18px;
+  }
+
+  .input-box input {
+    font-size: 13px;
+  }
+
+  .create-btn {
+    font-size: 13px;
+  }
+}
+
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 20px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #22b3a6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.auto-filled {
+  background-color: #f0f9f8;
+  border-color: #22b3a6 !important;
+}

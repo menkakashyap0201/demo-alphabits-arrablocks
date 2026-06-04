@@ -1,0 +1,226 @@
+.upgrade-page {
+    min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  padding-bottom: 110px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  max-width: 420px;
+  margin: 0 auto;
+}
+.upgrade-container {
+  
+   width: 100%;
+      max-width: 380px;
+   margin-left: 17px;
+}
+
+/* Header */
+.upgrade-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.upgrade-header h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.rank-badge {
+  font-size: 12px;
+  background: #e6f6f2;
+  color: #22b8a0;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.rank-badge span {
+  display: block;
+  font-size: 11px;
+  color: #22b8a0;
+}
+
+/* Miner Card */
+.miner-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.miner-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.miner-top h3 {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.pending {
+  background: #ffe7b3;
+  color: #d97706;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Icons */
+.miner-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.green { background: #22b8a0; }
+.blue { background: #4f7cff; }
+.purple { background: #9b5de5; }
+.orange { background: #f59e0b; }
+.red { background: #ef4444; }
+
+/* Progress */
+.progress-wrap {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #64748b;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #22b8a0;
+  border-radius: 6px;
+}
+
+/* Info */
+.miner-info {
+  display: flex;
+  justify-content: space-between;
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 12px;
+}
+
+.miner-info p {
+  margin-bottom: 6px;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profit {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #22b8a0;
+}
+
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 480px) {
+
+  .upgrade-page {
+    padding-bottom: 120px;
+    max-width: 100%;
+  }
+
+  .upgrade-container {
+   
+  }
+
+  /* HEADER */
+  .upgrade-header h2 {
+    font-size: 18px;
+  }
+
+  .rank-badge {
+    font-size: 11px;
+    padding: 5px 8px;
+    margin-right: 29px;
+  }
+
+  .rank-badge span {
+    font-size: 10px;
+  }
+
+  /* MINER CARD */
+  .miner-card {
+    padding: 14px;
+    border-radius: 18px;
+  
+    margin: 7px;
+  }
+
+  .miner-top {
+    gap: 8px;
+  }
+
+  .miner-top h3 {
+    font-size: 14px;
+  }
+
+  .pending {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+
+  /* ICON */
+  .miner-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+  }
+
+  /* PROGRESS */
+  .progress-wrap {
+    font-size: 11px;
+  }
+
+  .progress-bar {
+    height: 5px;
+  }
+
+  /* INFO BOX */
+  .miner-info {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .miner-info p {
+    margin-bottom: 4px;
+    font-size: 12px;
+  }
+
+  /* PROFIT */
+  .profit {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+}

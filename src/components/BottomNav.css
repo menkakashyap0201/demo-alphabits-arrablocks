@@ -1,0 +1,273 @@
+/* ===============================
+   GLOBAL SAFE RESET
+================================ */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ===============================
+   BOTTOM NAV CONTAINER
+================================ */
+.bottomNav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+
+  background: #ffffff;
+  padding: 13px 1px 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.12);
+  z-index: 999;
+}
+
+/* ===============================
+   NAV ITEMS
+================================ */
+.bottomNav > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.bottomNav > div:hover {
+  color: #22b8a0;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   ICON WRAPPER
+================================ */
+.icondiv {
+  height: 44px;
+  width: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #f3f4f6;
+  border-radius: 16px;
+
+  transition: background-color 0.3s ease;
+}
+
+.bottomNav > div:hover .icondiv {
+  background-color: rgba(34, 184, 160, 0.15);
+}
+
+/* ===============================
+   ICON STYLE
+================================ */
+.fiicon {
+  height: 22px;
+  width: 22px;
+
+  color: #6b7280;
+  transition: color 0.3s ease;
+}
+
+.bottomNav > div:hover .fiicon {
+  color: #22b8a0;
+}
+
+/* ===============================
+   CENTER MINE BUTTON
+================================ */
+.mineWrapper {
+  margin-top: -70px;
+}
+
+.outerCircle {
+  width: 80px;
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 -8px 22px rgba(0, 0, 0, 0.14);
+}
+
+.innerCircle {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #22b8a0, #1fa897);
+  border-radius: 50%;
+
+  box-shadow: 0 12px 26px rgba(34, 184, 160, 0.55);
+  transition: transform 0.25s ease;
+}
+
+.mineWrapper:hover .innerCircle {
+  transform: scale(1.08);
+}
+
+/* ===============================
+   MINE ICON + LABEL
+================================ */
+.icon {
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.mine {
+  margin-top: 6px;
+  font-weight: 600;
+  color: #22b8a0;
+}
+
+/* ===============================
+   ACTIVE STATE
+================================ */
+.bottomNav .active {
+  color: #22b8a0;
+}
+
+.bottomNav .active .icondiv {
+  background-color: rgba(34, 184, 160, 0.18);
+}
+
+.bottomNav .active .fiicon {
+  color: #22b8a0;
+}
+
+/* ===============================
+   MOBILE SAFETY
+================================ */
+@media (max-width: 400px) {
+  .bottomNav {
+    max-width: 100%;
+  }
+}
+
+
+/* ===============================
+   PHONE VIEW FIX (STABLE)
+================================ */
+@media (max-width: 420px) {
+  .bottomNav {
+    max-width: 90%;
+    padding: 12px 10px 14px;
+
+    justify-content: space-around;
+  }
+
+  .bottomNav > div {
+    flex: 1;
+  }
+
+  .icondiv {
+    height: 40px;
+    width: 40px;
+    border-radius: 14px;
+  }
+
+  .fiicon {
+    height: 20px;
+    width: 20px;
+  }
+
+  .mineWrapper {
+    margin-top: -60px;
+  }
+
+  .outerCircle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .innerCircle {
+    width: 46px;
+    height: 46px;
+  }
+
+  .icon {
+    font-size: 26px;
+  }
+
+  .mine {
+    font-size: 12px;
+  }
+}
+
+.bottomNav {
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+
+
+/* ===============================
+   320px MOBILE PERFECT FIX
+================================ */
+@media (max-width: 320px) {
+  .bottomNav {
+    max-width: 100%;
+    padding: 10px 1px 12px;
+
+    justify-content: space-around;
+  }
+
+  .bottomNav > div {
+    flex: 1;
+    font-size: 11px;
+  }
+
+  /* ICON WRAPPER */
+  .icondiv {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .fiicon {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* CENTER MINE BUTTON */
+  .mineWrapper {
+    margin-top: -55px;
+  }
+
+  .outerCircle {
+    width: 64px;
+    height: 64px;
+  }
+
+  .innerCircle {
+    width: 42px;
+    height: 42px;
+  }
+
+  .icon {
+    font-size: 24px;
+  }
+
+  .mine {
+    margin-top: 4px;
+    font-size: 11px;
+  }
+}

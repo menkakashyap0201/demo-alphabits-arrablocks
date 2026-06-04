@@ -1,0 +1,283 @@
+.withdraw-wrapper {
+   min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);;
+  padding: 20px 16px 140px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  max-width: 420px;
+  margin: 0 auto;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.withdraw-card {
+ width: 100%;
+  max-width: 380px;
+  padding: 20px 1px 30px;
+  margin: 0 auto;
+}
+
+/* Header */
+.withdraw-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.withdraw-header h2 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.withdraw-header button {
+  background: #fff;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Box */
+.box {
+  background: #f9fbfc;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.label {
+  font-size: 12px;
+  color: #7a8b99;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: #1abc9c;
+}
+
+.input.error {
+  border-color: #ff4757;
+}
+
+.error-text {
+  font-size: 12px;
+  color: #ff4757;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Amount */
+.amount-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.balance {
+  font-size: 12px;
+  color: #1abc9c;
+  font-weight: 600;
+}
+
+/* Cooldown */
+.cooldown-timer {
+  margin-top: 10px;
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  color: #856404;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Submit */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  background: #1abc9c;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit-btn.disabled {
+  background: #cfd8dc;
+  cursor: not-allowed;
+}
+
+/* Rules */
+.rules {
+  margin-top: 16px;
+  background: #f9fbfc;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.rules h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.rules ul {
+  padding-left: 18px;
+}
+
+.rules li {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+
+
+/* ================= LOADING STATE ================= */
+.asset1-page-loading {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 600;
+  max-width: 420px;
+  margin: 0 auto;
+
+  /* ✅ CENTER FIX */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.asset1-loading-container {
+  width: 100%;
+  max-width: 380px;
+  padding: 20px 16px 30px;
+  margin: 0 auto;
+}
+
+.asset1-loading-spinner {
+  width: 60px;
+  height: 60px;
+  border: 4px solid rgba(34, 184, 160, 0.1);
+  border-top: 4px solid #22b8a0;
+  border-radius: 50%;
+  animation: asset1-spin 1.2s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 20px rgba(34, 184, 160, 0.2);
+}
+
+@keyframes asset1-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.asset1-loading-text {
+  color: #22b8a0;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* ================= WITHDRAW HISTORY ================= */
+
+.withdrawhistory {
+  margin-top: 20px;
+  background: #f9fbfc;          /* same as boxes */
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.withdrawhistory h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.history-loading,
+.history-empty {
+  text-align: center;
+  color: #7a8b99;
+  font-size: 13px;
+  padding: 10px 0;
+}
+
+/* History Card */
+.history-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #eef2f5;
+}
+
+/* Rows */
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history-row.secondary {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #7a8b99;
+}
+
+/* Amount */
+.history-amount {
+  font-weight: 700;
+  color: #1abc9c; /* primary green */
+}
+
+/* Wallet */
+.history-wallet {
+  font-family: monospace;
+  font-size: 11px;
+}
+
+/* Date */
+.history-date {
+  font-size: 11px;
+}
+
+/* Status Badge */
+.history-status {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Status Colors (Mapped to 1,2,3) */
+.history-status.pending {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.history-status.success {
+  background: #e6f7f2;
+  color: #1abc9c;
+  border: 1px solid rgba(26, 188, 156, 0.3);
+}
+
+.history-status.failed {
+  background: #fdecea;
+  color: #ff4757;
+  border: 1px solid rgba(255, 71, 87, 0.3);
+}

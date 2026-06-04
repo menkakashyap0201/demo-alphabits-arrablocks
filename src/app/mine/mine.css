@@ -1,0 +1,619 @@
+.page-mine1 {
+  min-height: 100vh;
+  background:linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  padding-bottom: 110px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+  max-width: 420px;
+  margin: 0 auto;
+
+}
+.container-mine1 {
+      width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 20px 1px 30px;
+}
+
+/* HEADER */
+.header-mine1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.header-mine1 h2 {
+  margin: 0;
+  color: rgb(15 27 45);
+  font-weight: 900;
+}
+
+.userId-mine1 {
+  color: rgb(20 166 136);
+  font-size: 14px;
+}
+
+.headerIcons-mine1 {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 18px;
+}
+
+/* =========================
+   MAIN BALANCE CARD
+========================= */
+.card-mine1 {
+  background: linear-gradient(180deg, #ffffff, #f9fafb);
+  margin: 7px;
+  margin-bottom: 15px;
+  padding: 26px 22px 24px;
+  border-radius: 26px;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card-mine1:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   LABEL
+========================= */
+.label-mine1 {
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+/* =========================
+   BALANCE
+========================= */
+.balance-mine1 {
+  text-align: center;
+  font-size: 38px;
+  margin: 14px 0 6px;
+  font-weight: 800;
+  color: rgb(15 27 45);
+}
+
+.balance-mine1 span {
+  color: rgb(20 166 136);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* =========================
+   RATES ROW
+========================= */
+.rates-mine1 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+}
+
+.rates-mine1 > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rates-mine1 p {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.rates-mine1 span {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(20 166 136);
+}
+
+/* =========================
+   START MINING BUTTON
+========================= */
+.startBtn-mine1 {
+  margin-top: 20px;
+  width: 100%;
+  padding: 16px 24px;
+  background: linear-gradient(
+    135deg,
+    rgb(20 166 136),
+    #22c7a6
+  );
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 999px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 28px rgba(20, 166, 136, 0.35);
+}
+
+/* hover */
+.startBtn-mine1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px rgba(20, 166, 136, 0.45);
+  opacity: 0.95;
+}
+
+/* active */
+.startBtn-mine1:active {
+  transform: scale(0.98);
+}
+
+/* icon smooth */
+.startBtn-mine1 svg {
+  font-size: 18px;
+}
+
+
+.boostlink-mine1 {
+  text-decoration: none;
+  color: black;
+}
+
+/* BOOST */
+.boostTitle-mine1 {
+  display: flex;
+  gap: 10px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* BOOST GRID */
+.boostGrid-mine1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+/* CARD BASE */
+.boostCard-mine1 {
+  background: linear-gradient(180deg, #ffffff, #f9fafb);
+  border-radius: 20px;
+  padding: 18px 16px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* SOFT GLOW EFFECT */
+.boostCard-mine1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(20, 166, 136, 0.12),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.boostCard-mine1:hover::before {
+  opacity: 1;
+}
+
+/* HOVER */
+.boostCard-mine1:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ICON */
+.boostCard-mine1 svg {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.fizap-mine1 {
+  color: rgb(20 166 136);
+  border-radius: 50%;
+}
+
+.rispeedupline-mine1 {
+  color: rgb(20 166 136);
+}
+
+/* STATUS COLORS */
+.speedboost-mine1 {
+  color: rgb(20 166 136);
+}
+
+.lutimer-mine1 {
+  color: rgb(124 77 255);
+}
+
+.timeboost-mine1 {
+  color: rgb(124 77 255);
+}
+
+/* TITLE */
+.boostCard-mine1 h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 6px 0 4px;
+}
+
+/* DESCRIPTION */
+.boostCard-mine1 p {
+  font-size: 12.5px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* LOCKED STATE */
+.boostCard-mine1.locked {
+  background: linear-gradient(180deg, #fff5f5, #fff);
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+.boostCard-mine1.locked h4 {
+  color: #ef4444;
+}
+
+.boostCard-mine1.locked p {
+  color: #7f1d1d;
+}
+
+/* AVAILABLE STATE */
+.boostCard-mine1.available {
+  background: linear-gradient(180deg, #ecfdf5, #ffffff);
+  border-color: rgba(20, 166, 136, 0.35);
+}
+
+/* MOBILE FIX */
+@media (max-width: 360px) {
+  .boostGrid-mine1 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.iconLink-mine1 {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+.avatar-mine1 {
+  cursor: pointer;
+  text-decoration: none;
+
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    rgb(20 166 136),
+    #22c7a6
+  );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 6px 18px rgba(20, 166, 136, 0.45),
+    inset 0 1px 2px rgba(255, 255, 255, 0.6);
+
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* icon */
+.avatar-mine1 .fiuser {
+  font-size: 18px;
+  transition: transform 0.25s ease;
+}
+
+/* soft glow ring */
+.avatar-mine1::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(20, 166, 136, 0.35),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* hover effect */
+.avatar-mine1:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 28px rgba(20, 166, 136, 0.55);
+}
+
+.avatar-mine1:hover::before {
+  opacity: 1;
+}
+
+.avatar-mine1:hover .fiuser {
+  transform: scale(1.1);
+}
+
+/* active click */
+.avatar-mine1:active {
+  transform: scale(0.95);
+}
+
+
+.iconLink-mine1:hover,
+.avatar-mine1:hover {
+  opacity: 0.8;
+}
+
+/* DEPOSIT HISTORY CARD CENTER */
+.depositHistoryCard-mine1 {
+  text-align: center;
+}
+
+/* TITLE */
+.historyTitle-mine1 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: rgb(15 27 45);
+}
+
+/* EMPTY / LOADING */
+.historyLoading-mine1,
+.historyEmpty-mine1 {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* LIST */
+.historyList-mine1 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ROW */
+.historyItem-mine1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+/* COMMON COLUMN */
+.historyCol-mine1 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* AMOUNT COLUMN */
+.amountCol-mine1 {
+  text-align: left;
+  color: rgb(20 166 136);
+}
+
+/* DATE COLUMN */
+.dateCol-mine1 {
+  text-align: right;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* POPUP OVERLAY */
+.popup-overlay-mine1 {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.deposit-popup-mine1 {
+  background: #fff;
+  width: 90%;
+  max-width: 360px;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.popup-header-mine1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* CENTER LOADER */
+.loading-container-mine1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.9);
+  z-index: 9999;
+}
+
+.loading-mine1 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #22b8a0;
+}
+
+/* POPUP CONTENT */
+.popup-content-mine1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popup-content-mine1 label {
+  font-size: 14px;
+  color: #374151;
+  font-weight: 600;
+}
+
+/* AMOUNT INPUT */
+.enteramount-mine1 {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 14px;
+  border: 1.5px solid #e5e7eb;
+  outline: none;
+  background: #f9fafb;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.enteramount-mine1:focus {
+  border-color: rgb(20 166 136);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(20, 166, 136, 0.15);
+}
+
+.enteramount-mine1::placeholder {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.enteramount-mine1:disabled {
+  background: #e5e7eb;
+  cursor: not-allowed;
+}
+
+/* START BUTTON */
+.startBtn-mine1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  background-color: #18a889;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.startBtn-mine1:hover:not(:disabled) {
+  opacity: 0.9;
+  box-shadow: 0 6px 20px rgba(20, 166, 136, 0.35);
+}
+
+.startBtn-mine1:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* POPUP TOTAL EARNED CARD */
+.popup-balance-mine1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 166, 136, 0.08);
+  border: 1px solid rgba(20, 166, 136, 0.25);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.popup-balance-mine1 p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #065f46;
+}
+
+.popup-balance-mine1 span {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(20 166 136);
+}
+
+
+/* ================= LOADING STATE ================= */
+.asset1-page-loading {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 600;
+  max-width: 420px;
+  margin: 0 auto;
+
+  /* ✅ CENTER FIX */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.asset1-loading-container {
+  width: 100%;
+  max-width: 380px;
+  padding: 20px 16px 30px;
+  margin: 0 auto;
+}
+
+.asset1-loading-spinner {
+  width: 60px;
+  height: 60px;
+  border: 4px solid rgba(34, 184, 160, 0.1);
+  border-top: 4px solid #22b8a0;
+  border-radius: 50%;
+  animation: asset1-spin 1.2s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite;
+  margin: 0 auto 20px;
+  box-shadow: 0 8px 20px rgba(34, 184, 160, 0.2);
+}
+
+@keyframes asset1-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.asset1-loading-text {
+  color: #22b8a0;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+}
